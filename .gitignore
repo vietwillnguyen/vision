@@ -7,3 +7,7 @@ build/
 
 # Lavish local review artifacts
 .lavish/
+
+# Local env files; only the *.env.example templates are committed.
+.env
+visio-recorder.env
