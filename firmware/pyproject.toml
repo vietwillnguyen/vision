@@ -3,14 +3,14 @@ name = "visio-recorder"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
-    "supabase>=2.34.1",
+    "supabase>=2.34.3",
 ]
 
 [project.optional-dependencies]
 dev = [
     "pytest>=9.2.0",
-    "ruff>=0.17.5",
-    "mypy>=2.4.1",
+    "ruff>=0.17.8",
+    "mypy>=2.5.0",
 ]
 
 # Without a build-system table uv treats this as a virtual project: the package
